@@ -1,38 +1,93 @@
-.App {
-  text-align: center;
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
 }
 
-.App-logo {
-  height: 40vmin;
-  pointer-events: none;
-}
-
-@media (prefers-reduced-motion: no-preference) {
-  .App-logo {
-    animation: App-logo-spin infinite 20s linear;
-  }
-}
-
-.App-header {
-  background-color: #282c34;
+body {
+  font-family: 'Segoe UI', Arial, sans-serif;
+  background-color: #f0f0f0;
   min-height: 100vh;
   display: flex;
-  flex-direction: column;
   align-items: center;
   justify-content: center;
-  font-size: calc(10px + 2vmin);
-  color: white;
 }
 
-.App-link {
-  color: #61dafb;
+.app {
+  background-color: #e0e0e0;
+  border-radius: 16px;
+  padding: 32px;
+  width: 100%;
+  max-width: 700px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.15);
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
 }
 
-@keyframes App-logo-spin {
-  from {
-    transform: rotate(0deg);
-  }
-  to {
-    transform: rotate(360deg);
-  }
+.result {
+  width: 100%;
+}
+
+.result input {
+  width: 100%;
+  padding: 12px 16px;
+  border: 2px solid #aaaaaa;
+  border-radius: 8px;
+  background-color: #f5f5f5;
+  font-size: 1.2rem;
+  color: #333;
+  outline: none;
+  cursor: text;
+}
+
+.keyboard {
+  background-color: #d4d4d4;
+  border-radius: 12px;
+  padding: 20px 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.fila {
+  display: flex;
+  justify-content: center;
+  gap: 6px;
+}
+
+.tecla {
+  width: 44px;
+  height: 44px;
+  background: linear-gradient(to bottom, #ffffff, #d8d8d8);
+  border: 1px solid #aaaaaa;
+  border-bottom: 3px solid #888888;
+  border-radius: 6px;
+  font-size: 0.9rem;
+  font-weight: 600;
+  color: #333;
+  cursor: pointer;
+  transition: all 0.08s ease;
+}
+
+.tecla:hover {
+  background: linear-gradient(to bottom, #ffffff, #ececec);
+  border-bottom-color: #666;
+}
+
+.tecla:active {
+  transform: translateY(2px);
+  border-bottom-width: 1px;
+  background: linear-gradient(to bottom, #d8d8d8, #c0c0c0);
+}
+
+.tecla-espacio {
+  width: 120px;
+}
+
+.tecla-borrar {
+  width: 60px;
+  background: linear-gradient(to bottom, #e8e8e8, #c8c8c8);
+  border-bottom-color: #777;
+  font-size: 0.7rem;
 }
